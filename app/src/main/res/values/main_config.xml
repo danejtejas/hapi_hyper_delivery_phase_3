@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HapiHyper Delivery</string>
+
+    <string name="web_service_config">https://hapihyper.com/admin/</string>
+    <!--<string name="web_service_config">https://hapihyper.com/admin/ https://leviphil.com/hapihyper/hapi_hyper/admin/</string>-->
+
+    <string name="facebook_id">1450671588715403</string>
+
+    <string name="key_map">AIzaSyCH7DT_fligrk_4Y3VjMrmHsdyYVuP-_Wg</string>
+
+    <string name="pay_stack_public_key">pk_live_12f812935d21db3f3229edc115f7cc990bd407cc</string>
+
+</resources>

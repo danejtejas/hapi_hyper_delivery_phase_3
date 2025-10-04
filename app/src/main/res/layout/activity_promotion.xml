@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include layout="@layout/layout_header_back" />
+
+
+    <EditText
+        android:id="@+id/edtPromoCode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="15dp"
+        android:background="@drawable/bg_edit_border_black"
+        android:hint="@string/enter_promo_code"
+        android:inputType="text"
+        android:padding="@dimen/padding_vertical"
+        android:textColor="@color/black"
+        android:textColorHint="@color/gray3"
+        android:textSize="20sp" />
+
+
+    <com.hapihyper.delivery.widget.TextViewRaleway
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="12dp"
+        android:gravity="center"
+        android:text="@string/promo_code_message"
+        android:textColor="@color/gray3"
+        android:textSize="20sp" />
+
+
+    <com.hapihyper.delivery.widget.TextViewRaleway
+        android:id="@+id/applyButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginRight="15dp"
+        android:layout_marginBottom="10dp"
+        android:background="@color/to"
+        android:gravity="center"
+        android:paddingTop="@dimen/dimen_1x"
+        android:paddingBottom="@dimen/dimen_1x"
+        android:text="@string/apply_promo_code"
+        android:textColor="@color/white"
+        android:textSize="24sp" />
+
+
+</LinearLayout>

@@ -1,0 +1,64 @@
+{
+  "project_info": {
+    "project_number": "768317598176",
+    "firebase_url": "https://hapihyper-delive-1606110644296.firebaseio.com",
+    "project_id": "hapihyper-delive-1606110644296",
+    "storage_bucket": "hapihyper-delive-1606110644296.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768317598176:android:0c4d8ed1414fad057ce385",
+        "android_client_info": {
+          "package_name": "com.hapihyper.delivery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "768317598176-33veh1rcls965ensqncq7335hm2jkigk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hapihyper.delivery",
+            "certificate_hash": "3f2d10dbe32106ae117e4937ac7f920ec4981cd2"
+          }
+        },
+        {
+          "client_id": "768317598176-8k51jd7rlvquqao72c91fecmtrco2d5q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hapihyper.delivery",
+            "certificate_hash": "04e5839e8c6ae3d8acfbc305878cbd2b5bc9eff3"
+          }
+        },
+        {
+          "client_id": "768317598176-bot6rvlqff6u190meijr7oipm4vpfct2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hapihyper.delivery",
+            "certificate_hash": "94ae9787670c424b3c72afea0e41579362abe88a"
+          }
+        },
+        {
+          "client_id": "768317598176-3gsqpngfmb3u4pk9kj4414h61e30cksk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyk2UMOSHBO5DOV7uf73eA7S8i2C-jzTU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "768317598176-3gsqpngfmb3u4pk9kj4414h61e30cksk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

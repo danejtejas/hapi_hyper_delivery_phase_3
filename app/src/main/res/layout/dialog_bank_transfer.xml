@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:padding="10dp"
+    android:layout_marginBottom="20dp"
+    >
+
+    <View
+        android:id="@+id/border_line"
+        android:layout_width="70dp"
+        android:layout_height="2dp"
+        android:layout_marginTop="10dp"
+        android:background="#EEE"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/linear_account_no"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="@dimen/space_tiny"
+        android:layout_marginTop="60dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/border_line"
+        >
+
+        <com.hapihyper.delivery.widget.TextViewFontAwesome
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@color/transparent"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="@string/ic_money"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_size_large" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/space_tiny"
+            android:gravity="center_vertical"
+            android:text="Enter your Email Id"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_size_large" />
+
+    </LinearLayout>
+
+
+    <EditText
+        android:id="@+id/ev_account_no"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_textbox_white"
+        android:backgroundTint="@color/black"
+        android:gravity="center_vertical|left"
+        android:hint="xyz@gmail.com"
+        android:inputType="text"
+        android:padding="@dimen/padding_vertical"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:textSize="@dimen/text_size_normal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linear_account_no"
+        />
+
+    <LinearLayout
+        android:id="@+id/linear_amt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="@dimen/space_tiny"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ev_account_no">
+
+        <com.hapihyper.delivery.widget.TextViewFontAwesome
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@color/transparent"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="@string/ic_money"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_size_large" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/space_tiny"
+            android:gravity="center_vertical"
+            android:text="Amount"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_size_large" />
+
+    </LinearLayout>
+
+
+    <EditText
+        android:id="@+id/et_amt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_textbox_white"
+        android:backgroundTint="@color/black"
+        android:inputType="number"
+        android:hint="0"
+        android:padding="@dimen/padding_vertical"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:textSize="@dimen/text_size_normal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linear_amt"
+        />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_submit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_25dp"
+        android:text="Submit"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/et_amt" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

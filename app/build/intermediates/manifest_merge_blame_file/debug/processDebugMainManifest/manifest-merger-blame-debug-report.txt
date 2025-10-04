@@ -1,0 +1,999 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.hapihyper.delivery"
+4    android:versionCode="12"
+5    android:versionName="3.8" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.CAMERA" />
+11-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:5:5-65
+11-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:5:22-62
+12
+13    <uses-feature
+13-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:7:5-9:36
+14        android:name="android.hardware.camera"
+14-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:8:9-47
+15        android:required="false" />
+15-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:9:9-33
+16    <uses-feature
+16-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:10:5-12:36
+17        android:name="android.hardware.camera.autofocus"
+17-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:11:9-57
+18        android:required="false" />
+18-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:12:9-33
+19
+20    <uses-permission android:name="android.permission.INTERNET" />
+20-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:14:5-67
+20-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:14:22-64
+21    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+21-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:15:5-79
+21-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:15:22-76
+22    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+22-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:16:5-81
+22-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:16:22-78
+23    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+23-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:17:5-80
+23-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:17:22-77
+24    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+24-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:18:5-81
+24-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:18:22-78
+25    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+25-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:19:5-79
+25-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:19:22-76
+26    <uses-permission android:name="android.permission.WAKE_LOCK" />
+26-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:20:5-68
+26-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:20:22-65
+27    <uses-permission android:name="android.permission.VIBRATE" />
+27-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:21:5-66
+27-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:21:22-63
+28    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+28-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:22:5-71
+28-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:22:22-68
+29    <uses-permission android:name="android.permission.USE_CREDENTIALS" />
+29-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:23:5-74
+29-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:23:22-71
+30    <uses-permission android:name="android.permission.READ_PHONE_STATE" /> <!-- <uses-permission android:name="android.permission.ACCESS_MOCK_LOCATION" /> -->
+30-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:24:5-75
+30-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:24:22-72
+31    <uses-permission android:name="android.permission.CALL_PHONE" />
+31-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:25:5-69
+31-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:25:22-66
+32    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+32-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:26:5-98
+32-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:26:22-95
+33    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" /> <!-- Creates a custom permission so only this app can receive its messages. -->
+33-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:27:5-77
+33-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:27:22-74
+34    <permission
+34-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:28:5-30:47
+35        android:name="com.hapihyper.delivery.permission.C2D_MESSAGE"
+35-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:29:9-69
+36        android:protectionLevel="signature" />
+36-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:30:9-44
+37
+38    <uses-permission android:name="com.hapihyper.delivery.permission.C2D_MESSAGE" /> <!-- This app has permission to register and receive data message. -->
+38-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:32:5-85
+38-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:32:22-82
+39    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+39-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:33:5-82
+39-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:33:22-79
+40
+41    <uses-feature
+41-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:35:5-37:35
+42        android:glEsVersion="0x00020000"
+42-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:36:9-41
+43        android:required="true" />
+43-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:37:9-32
+44
+45    <queries>
+45-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:17:5-19:15
+46        <package android:name="com.facebook.katana" />
+46-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:18:9-55
+46-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:18:18-52
+47        <!-- Needs to be explicitly declared on Android R+ -->
+48        <package android:name="com.google.android.apps.maps" />
+48-->[com.google.android.gms:play-services-maps:19.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/fc6039b33ea57bd05cd80e37ef18f44d/transformed/jetified-play-services-maps-19.0.0/AndroidManifest.xml:33:9-64
+48-->[com.google.android.gms:play-services-maps:19.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/fc6039b33ea57bd05cd80e37ef18f44d/transformed/jetified-play-services-maps-19.0.0/AndroidManifest.xml:33:18-61
+49    </queries>
+50
+51    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+51-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:16:5-79
+51-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:16:22-76
+52
+53    <permission
+53-->[androidx.core:core:1.13.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e118d10663fce66fab9bf0e9a9b94108/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+54        android:name="com.hapihyper.delivery.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+54-->[androidx.core:core:1.13.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e118d10663fce66fab9bf0e9a9b94108/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+55        android:protectionLevel="signature" />
+55-->[androidx.core:core:1.13.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e118d10663fce66fab9bf0e9a9b94108/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+56
+57    <uses-permission android:name="com.hapihyper.delivery.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+57-->[androidx.core:core:1.13.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e118d10663fce66fab9bf0e9a9b94108/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+57-->[androidx.core:core:1.13.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e118d10663fce66fab9bf0e9a9b94108/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+58    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+58-->[com.android.installreferrer:installreferrer:1.0] /Users/tejas/.gradle/caches/8.10.2/transforms/67edd8d0daaeb1ffaaabaa1b42cc77f1/transformed/jetified-installreferrer-1.0/AndroidManifest.xml:9:5-110
+58-->[com.android.installreferrer:installreferrer:1.0] /Users/tejas/.gradle/caches/8.10.2/transforms/67edd8d0daaeb1ffaaabaa1b42cc77f1/transformed/jetified-installreferrer-1.0/AndroidManifest.xml:9:22-107
+59
+60    <application
+60-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:39:5-309:19
+61        android:name="com.hapihyper.delivery.volleynetwork.ControllerRequest"
+61-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:40:9-56
+62        android:allowBackup="true"
+62-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:41:9-35
+63        android:allowClearUserData="true"
+63-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:42:9-42
+64        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+64-->[androidx.core:core:1.13.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e118d10663fce66fab9bf0e9a9b94108/transformed/core-1.13.0/AndroidManifest.xml:28:18-86
+65        android:dataExtractionRules="@xml/data_extraction_rules"
+65-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:43:9-65
+66        android:debuggable="true"
+67        android:extractNativeLibs="false"
+68        android:icon="@mipmap/ic_launcher"
+68-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:44:9-43
+69        android:label="@string/app_name"
+69-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:45:9-41
+70        android:largeHeap="true"
+70-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:46:9-33
+71        android:requestLegacyExternalStorage="true"
+71-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:47:9-52
+72        android:resizeableActivity="false"
+72-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:48:9-43
+73        android:roundIcon="@mipmap/ic_launcher_round"
+73-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:49:9-54
+74        android:supportsRtl="true"
+74-->[com.github.jaytj95:freedrawview:v1.0.2] /Users/tejas/.gradle/caches/8.10.2/transforms/9520f50b4a873eebb85cd635dd262722/transformed/jetified-freedrawview-v1.0.2/AndroidManifest.xml:14:9-35
+75        android:testOnly="true"
+76        android:theme="@style/AppTheme"
+76-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:50:9-40
+77        android:usesCleartextTraffic="true" >
+77-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:51:9-44
+78        <activity
+78-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:54:9-56:40
+79            android:name="com.hapihyper.delivery.activities.WebViewActivity"
+79-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:55:13-55
+80            android:exported="false" />
+80-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:56:13-37
+81        <activity
+81-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:57:9-60:48
+82            android:name="com.hapihyper.delivery.activities.BankTransferActivity"
+82-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:58:13-60
+83            android:exported="false"
+83-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:59:13-37
+84            android:theme="@style/AppTheme1" />
+84-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:60:13-45
+85
+86        <uses-library
+86-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:62:9-64:40
+87            android:name="org.apache.http.legacy"
+87-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:63:13-50
+88            android:required="false" />
+88-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:64:13-37
+89
+90        <meta-data
+90-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:66:9-68:69
+91            android:name="com.google.android.gms.version"
+91-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:67:13-58
+92            android:value="@integer/google_play_services_version" />
+92-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:68:13-66
+93        <meta-data
+93-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:69:9-71:53
+94            android:name="com.google.android.gms.app_id"
+94-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:70:13-57
+95            android:value="@string/google_app_id" />
+95-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:71:13-50
+96        <meta-data
+96-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:72:9-74:47
+97            android:name="com.google.android.maps.v2.API_KEY"
+97-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:73:13-62
+98            android:value="@string/key_map" />
+98-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:74:13-44
+99        <!--
+100  <meta-data
+101            android:name="com.facebook.sdk.ApplicationId"
+102            android:value="@string/facebook_id" />
+103        -->
+104        <!--
+105<meta-data
+106            android:name="com.facebook.sdk.ClientToken"
+107            android:value="your_facebook_client_token" />
+108        -->
+109        <!--
+110 <provider
+111            android:name="com.facebook.FacebookContentProvider"
+112            android:authorities="com.facebook.app.FacebookContentProvider821924437920124"
+113            android:exported="true" />
+114        -->
+115        <!-- [START firebase_service] -->
+116        <service
+116-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:92:9-98:19
+117            android:name="com.hapihyper.delivery.fcm.MyFirebaseMessagingService"
+117-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:93:13-59
+118            android:exported="false" >
+118-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:94:13-37
+119            <intent-filter>
+119-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:95:13-97:29
+120                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+120-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:96:17-78
+120-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:96:25-75
+121            </intent-filter>
+122        </service> <!-- [END firebase_service] -->
+123        <!-- [START firebase_iid_service] -->
+124        <!-- <service android:name=".fcm.MyFirebaseInstanceIDService"> -->
+125        <!-- <intent-filter> -->
+126        <!-- <action android:name="com.google.firebase.INSTANCE_ID_EVENT" /> -->
+127        <!-- </intent-filter> -->
+128        <!-- </service> -->
+129        <activity
+129-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:105:9-110:52
+130            android:name="com.hapihyper.delivery.activities.MainActivity"
+130-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:106:13-52
+131            android:configChanges="keyboardHidden|orientation|screenSize"
+131-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:107:13-74
+132            android:keepScreenOn="true"
+132-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:108:13-40
+133            android:label="@string/app_name"
+133-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:109:13-45
+134            android:screenOrientation="portrait" />
+134-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:110:13-49
+135        <activity
+135-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:111:9-116:52
+136            android:name="com.hapihyper.delivery.activities.StartTaskDriverActivity"
+136-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:112:13-63
+137            android:configChanges="keyboardHidden|orientation|screenSize"
+137-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:113:13-74
+138            android:keepScreenOn="true"
+138-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:114:13-40
+139            android:label="@string/app_name"
+139-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:115:13-45
+140            android:screenOrientation="portrait" />
+140-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:116:13-49
+141        <activity
+141-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:117:9-122:52
+142            android:name="com.hapihyper.delivery.activities.EditProfileFirstActivity"
+142-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:118:13-64
+143            android:configChanges="keyboardHidden|orientation|screenSize"
+143-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:119:13-74
+144            android:keepScreenOn="true"
+144-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:120:13-40
+145            android:label="@string/app_name"
+145-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:121:13-45
+146            android:screenOrientation="portrait" />
+146-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:122:13-49
+147        <activity
+147-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:123:9-127:52
+148            android:name="com.hapihyper.delivery.activities.PaymentStripeActivity"
+148-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:124:13-61
+149            android:configChanges="keyboardHidden|orientation|screenSize"
+149-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:125:13-74
+150            android:label="@string/app_name"
+150-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:126:13-45
+151            android:screenOrientation="portrait" />
+151-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:127:13-49
+152        <activity
+152-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:128:9-132:52
+153            android:name="com.hapihyper.delivery.activities.AddPointActivity"
+153-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:129:13-56
+154            android:configChanges="keyboardHidden|orientation|screenSize"
+154-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:130:13-74
+155            android:label="@string/app_name"
+155-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:131:13-45
+156            android:screenOrientation="portrait" />
+156-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:132:13-49
+157        <activity
+157-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:133:9-137:52
+158            android:name="com.hapihyper.delivery.activities.SignUpActivity"
+158-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:134:13-54
+159            android:configChanges="keyboardHidden|orientation|screenSize"
+159-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:135:13-74
+160            android:label="@string/app_name"
+160-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:136:13-45
+161            android:screenOrientation="portrait" />
+161-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:137:13-49
+162        <activity
+162-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:138:9-142:52
+163            android:name="com.hapihyper.delivery.activities.PassengerPage2Activity"
+163-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:139:13-62
+164            android:configChanges="keyboardHidden|orientation|screenSize"
+164-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:140:13-74
+165            android:label="@string/app_name"
+165-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:141:13-45
+166            android:screenOrientation="portrait" />
+166-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:142:13-49
+167        <activity
+167-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:143:9-155:20
+168            android:name="com.hapihyper.delivery.activities.WaitDriverConfirmActivity"
+168-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:144:13-65
+169            android:configChanges="keyboardHidden|orientation|screenSize"
+169-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:145:13-74
+170            android:exported="true"
+170-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:146:13-36
+171            android:label="@string/app_name"
+171-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:147:13-45
+172            android:screenOrientation="portrait" >
+172-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:148:13-49
+173            <intent-filter>
+173-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:149:13-151:29
+174                <action android:name="com.hapihyper.delivery.FINISH" />
+174-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:150:17-72
+174-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:150:25-69
+175            </intent-filter>
+176            <intent-filter>
+176-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:152:13-154:29
+177                <action android:name="com.hapihyper.delivery.COUNTDRIVER" />
+177-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:153:17-77
+177-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:153:25-74
+178            </intent-filter>
+179        </activity>
+180        <activity
+180-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:156:9-161:52
+181            android:name="com.hapihyper.delivery.activities.PaymentStripeFinishActivity"
+181-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:157:13-67
+182            android:configChanges="keyboardHidden|orientation|screenSize"
+182-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:158:13-74
+183            android:keepScreenOn="true"
+183-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:159:13-40
+184            android:label="@string/app_name"
+184-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:160:13-45
+185            android:screenOrientation="portrait" />
+185-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:161:13-49
+186        <activity
+186-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:162:9-166:52
+187            android:name="com.hapihyper.delivery.activities.OnlineActivity"
+187-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:163:13-54
+188            android:configChanges="keyboardHidden|orientation|screenSize"
+188-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:164:13-74
+189            android:label="@string/app_name"
+189-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:165:13-45
+190            android:screenOrientation="portrait" />
+190-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:166:13-49
+191        <activity
+191-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:167:9-171:52
+192            android:name="com.hapihyper.delivery.activities.ConfirmActivity"
+192-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:168:13-55
+193            android:configChanges="keyboardHidden|orientation|screenSize"
+193-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:169:13-74
+194            android:label="@string/app_name"
+194-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:170:13-45
+195            android:screenOrientation="portrait" />
+195-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:171:13-49
+196        <activity
+196-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:172:9-176:52
+197            android:name="com.hapihyper.delivery.activities.DetailTripHistoryActivity"
+197-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:173:13-65
+198            android:configChanges="keyboardHidden|orientation|screenSize"
+198-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:174:13-74
+199            android:label="@string/app_name"
+199-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:175:13-45
+200            android:screenOrientation="portrait" />
+200-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:176:13-49
+201        <activity
+201-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:177:9-181:52
+202            android:name="com.hapihyper.delivery.activities.PaymentHistoryActivity"
+202-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:178:13-62
+203            android:configChanges="keyboardHidden|orientation|screenSize"
+203-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:179:13-74
+204            android:label="@string/app_name"
+204-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:180:13-45
+205            android:screenOrientation="portrait" />
+205-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:181:13-49
+206        <activity
+206-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:182:9-186:52
+207            android:name="com.hapihyper.delivery.activities.PaymentTransferActivity"
+207-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:183:13-63
+208            android:configChanges="keyboardHidden|orientation|screenSize"
+208-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:184:13-74
+209            android:label="@string/app_name"
+209-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:185:13-45
+210            android:screenOrientation="portrait" />
+210-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:186:13-49
+211        <activity
+211-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:187:9-191:52
+212            android:name="com.hapihyper.delivery.activities.DetailTransferActivity"
+212-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:188:13-62
+213            android:configChanges="keyboardHidden|orientation|screenSize"
+213-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:189:13-74
+214            android:label="@string/app_name"
+214-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:190:13-45
+215            android:screenOrientation="portrait" />
+215-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:191:13-49
+216        <activity
+216-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:192:9-196:52
+217            android:name="com.hapihyper.delivery.activities.PayoutActivity"
+217-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:193:13-54
+218            android:configChanges="keyboardHidden|orientation|screenSize"
+218-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:194:13-74
+219            android:label="@string/app_name"
+219-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:195:13-45
+220            android:screenOrientation="portrait" />
+220-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:196:13-49
+221        <activity
+221-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:197:9-201:52
+222            android:name="com.hapihyper.delivery.activities.PaymentPointActivity"
+222-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:198:13-60
+223            android:configChanges="keyboardHidden|orientation|screenSize"
+223-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:199:13-74
+224            android:label="@string/app_name"
+224-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:200:13-45
+225            android:screenOrientation="portrait" />
+225-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:201:13-49
+226        <activity
+226-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:202:9-206:52
+227            android:name="com.hapihyper.delivery.activities.RateDriverActivity"
+227-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:203:13-58
+228            android:configChanges="keyboardHidden|orientation|screenSize"
+228-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:204:13-74
+229            android:label="@string/app_name"
+229-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:205:13-45
+230            android:screenOrientation="portrait" />
+230-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:206:13-49
+231        <activity
+231-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:207:9-217:20
+232            android:name="com.hapihyper.delivery.activities.SplashActivity"
+232-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:208:13-54
+233            android:exported="true"
+233-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:209:13-36
+234            android:label="@string/app_name"
+234-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:210:13-45
+235            android:screenOrientation="portrait" >
+235-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:211:13-49
+236            <intent-filter>
+236-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:212:13-216:29
+237                <action android:name="android.intent.action.MAIN" />
+237-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:213:17-69
+237-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:213:25-66
+238
+239                <category android:name="android.intent.category.LAUNCHER" />
+239-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:215:17-77
+239-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:215:27-74
+240            </intent-filter>
+241        </activity>
+242        <activity
+242-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:218:9-222:52
+243            android:name="com.hapihyper.delivery.activities.LoginActivity"
+243-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:219:13-53
+244            android:configChanges="keyboardHidden|orientation|screenSize"
+244-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:220:13-74
+245            android:label="@string/app_name"
+245-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:221:13-45
+246            android:screenOrientation="portrait" />
+246-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:222:13-49
+247        <!--
+248   <activity
+249            android:name="com.facebook.FacebookActivity"
+250            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+251            android:label="@string/app_name" />
+252        -->
+253        <activity
+253-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:229:9-233:52
+254            android:name="com.hapihyper.delivery.activities.UpdateProFileActivity"
+254-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:230:13-61
+255            android:configChanges="keyboardHidden|orientation|screenSize"
+255-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:231:13-74
+256            android:label="@string/app_name"
+256-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:232:13-45
+257            android:screenOrientation="portrait" />
+257-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:233:13-49
+258        <activity
+258-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:234:9-238:52
+259            android:name="com.hapihyper.delivery.activities.ShowPassengerActivity"
+259-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:235:13-61
+260            android:configChanges="keyboardHidden|orientation|screenSize"
+260-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:236:13-74
+261            android:label="@string/app_name"
+261-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:237:13-45
+262            android:screenOrientation="portrait" />
+262-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:238:13-49
+263        <activity
+263-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:239:9-243:52
+264            android:name="com.hapihyper.delivery.activities.RequestPassengerActivity"
+264-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:240:13-64
+265            android:configChanges="keyboardHidden|orientation|screenSize"
+265-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:241:13-74
+266            android:label="@string/app_name"
+266-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:242:13-45
+267            android:screenOrientation="portrait" />
+267-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:243:13-49
+268        <activity
+268-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:244:9-248:52
+269            android:name="com.hapihyper.delivery.activities.StartTripForDriverActivity"
+269-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:245:13-66
+270            android:configChanges="keyboardHidden|orientation|screenSize"
+270-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:246:13-74
+271            android:label="@string/app_name"
+271-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:247:13-45
+272            android:screenOrientation="portrait" />
+272-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:248:13-49
+273        <activity
+273-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:249:9-253:52
+274            android:name="com.hapihyper.delivery.activities.RatingPassengerActivity"
+274-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:250:13-63
+275            android:configChanges="keyboardHidden|orientation|screenSize"
+275-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:251:13-74
+276            android:label="@string/app_name"
+276-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:252:13-45
+277            android:screenOrientation="portrait" />
+277-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:253:13-49
+278        <activity
+278-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:254:9-258:52
+279            android:name="com.hapihyper.delivery.activities.StartTripForPassengerActivity"
+279-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:255:13-69
+280            android:configChanges="keyboardHidden|orientation|screenSize"
+280-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:256:13-74
+281            android:label="@string/app_name"
+281-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:257:13-45
+282            android:screenOrientation="portrait" />
+282-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:258:13-49
+283        <activity
+283-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:259:9-262:52
+284            android:name="com.hapihyper.delivery.activities.SignatureActivity"
+284-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:260:13-57
+285            android:configChanges="keyboardHidden|orientation|screenSize"
+285-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:261:13-74
+286            android:screenOrientation="portrait" />
+286-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:262:13-49
+287        <activity android:name="com.hapihyper.delivery.activities.Ac_ConfirmPayByCash" />
+287-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:263:9-68
+287-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:263:19-65
+288        <activity
+288-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:264:9-268:52
+289            android:name="com.hapihyper.delivery.activities.MyShareCodeActivity"
+289-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:265:13-59
+290            android:configChanges="keyboardHidden|orientation|screenSize"
+290-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:266:13-74
+291            android:label="@string/app_name"
+291-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:267:13-45
+292            android:screenOrientation="portrait" />
+292-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:268:13-49
+293        <activity
+293-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:269:9-273:52
+294            android:name="com.hapihyper.delivery.activities.PromotionActivity"
+294-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:270:13-57
+295            android:configChanges="keyboardHidden|orientation|screenSize"
+295-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:271:13-74
+296            android:label="@string/app_name"
+296-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:272:13-45
+297            android:screenOrientation="portrait" />
+297-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:273:13-49
+298        <activity
+298-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:274:9-278:52
+299            android:name="com.hapihyper.delivery.activities.TermsConditionActivity"
+299-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:275:13-62
+300            android:configChanges="keyboardHidden|orientation|screenSize"
+300-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:276:13-74
+301            android:label="@string/app_name"
+301-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:277:13-45
+302            android:screenOrientation="portrait" />
+302-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:278:13-49
+303        <activity
+303-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:279:9-283:52
+304            android:name="com.hapihyper.delivery.activities.IntroActivity"
+304-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:280:13-53
+305            android:configChanges="keyboardHidden|orientation|screenSize"
+305-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:281:13-74
+306            android:label="@string/app_name"
+306-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:282:13-45
+307            android:screenOrientation="portrait" />
+307-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:283:13-49
+308        <!--
+309<activity
+310            android:name="com.facebook.FacebookActivity"
+311            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+312            android:label="@string/app_name" />
+313        -->
+314        <!-- crop image library -->
+315        <activity android:name="com.soundcloud.android.crop.CropImageActivity" />
+315-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:291:9-82
+315-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:291:19-79
+316
+317        <service
+317-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:293:9-296:43
+318            android:name="com.hapihyper.delivery.ServiceUpdateLocation"
+318-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:294:13-50
+319            android:exported="true"
+319-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:295:13-36
+320            android:stopWithTask="true" />
+320-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:296:13-40
+321        <service
+321-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:297:9-299:39
+322            android:name="com.hapihyper.delivery.RequestService"
+322-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:298:13-43
+323            android:exported="true" />
+323-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:299:13-36
+324        <service android:name="com.hapihyper.delivery.service.FusedLocationService" />
+324-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:300:9-65
+324-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:300:18-62
+325
+326        <receiver
+326-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:302:9-308:20
+327            android:name="com.hapihyper.delivery.receiver.RequestReceiver"
+327-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:303:13-53
+328            android:exported="true" >
+328-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:304:13-36
+329            <intent-filter>
+329-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:305:13-307:29
+330                <action android:name="com.hapihyper.delivery.ACTION_REQUEST" />
+330-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:306:17-80
+330-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:306:25-77
+331            </intent-filter>
+332        </receiver>
+333
+334        <activity
+334-->[com.karumi:dexter:6.0.2] /Users/tejas/.gradle/caches/8.10.2/transforms/239146f4c1aae84265754c5b25464a02/transformed/jetified-dexter-6.0.2/AndroidManifest.xml:27:9-29:72
+335            android:name="com.karumi.dexter.DexterActivity"
+335-->[com.karumi:dexter:6.0.2] /Users/tejas/.gradle/caches/8.10.2/transforms/239146f4c1aae84265754c5b25464a02/transformed/jetified-dexter-6.0.2/AndroidManifest.xml:28:13-60
+336            android:theme="@style/Dexter.Internal.Theme.Transparent" />
+336-->[com.karumi:dexter:6.0.2] /Users/tejas/.gradle/caches/8.10.2/transforms/239146f4c1aae84265754c5b25464a02/transformed/jetified-dexter-6.0.2/AndroidManifest.xml:29:13-69
+337        <activity
+337-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:11:9-13:63
+338            android:name="co.paystack.android.ui.PinActivity"
+338-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:12:13-62
+339            android:theme="@style/Paystack.Dialog.PinEntry" />
+339-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:13:13-60
+340        <activity
+340-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:14:9-16:63
+341            android:name="co.paystack.android.ui.OtpActivity"
+341-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:15:13-62
+342            android:theme="@style/Paystack.Dialog.OtpEntry" />
+342-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:16:13-60
+343        <activity
+343-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:17:9-19:63
+344            android:name="co.paystack.android.ui.AuthActivity"
+344-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:18:13-63
+345            android:theme="@style/Paystack.Dialog.OtpEntry" />
+345-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:19:13-60
+346        <activity
+346-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:20:9-22:64
+347            android:name="co.paystack.android.ui.CardActivity"
+347-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:21:13-63
+348            android:theme="@style/Paystack.Dialog.CardEntry" />
+348-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:22:13-61
+349        <activity
+349-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:23:9-25:54
+350            android:name="co.paystack.android.ui.AddressVerificationActivity"
+350-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:24:13-78
+351            android:theme="@style/Paystack.Dialog" />
+351-->[co.paystack.android:paystack:3.1.3] /Users/tejas/.gradle/caches/8.10.2/transforms/a8d1f8752c11c385d495408130864104/transformed/jetified-paystack-3.1.3/AndroidManifest.xml:25:13-51
+352        <activity
+352-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:22:9-25:66
+353            android:name="com.facebook.FacebookActivity"
+353-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:23:13-57
+354            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+354-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:24:13-96
+355            android:theme="@style/com_facebook_activity_theme" />
+355-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:25:13-63
+356        <activity android:name="com.facebook.CustomTabMainActivity" />
+356-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:26:9-71
+356-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:26:19-68
+357        <activity
+357-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:27:9-41:20
+358            android:name="com.facebook.CustomTabActivity"
+358-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:28:13-58
+359            android:exported="true" >
+359-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:29:13-36
+360            <intent-filter>
+360-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:31:13-40:29
+361                <action android:name="android.intent.action.VIEW" />
+361-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:32:17-69
+361-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:32:25-66
+362
+363                <category android:name="android.intent.category.DEFAULT" />
+363-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:34:17-76
+363-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:34:27-73
+364                <category android:name="android.intent.category.BROWSABLE" />
+364-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:35:17-78
+364-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:35:27-75
+365
+366                <data
+366-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:37:17-39:50
+367                    android:host="cct.com.hapihyper.delivery"
+367-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:38:21-56
+368                    android:scheme="fbconnect" />
+368-->[com.facebook.android:facebook-common:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/03bdde966e675a1d919e6097c3f02fdb/transformed/jetified-facebook-common-17.0.1/AndroidManifest.xml:39:21-47
+369            </intent-filter>
+370        </activity>
+371
+372        <provider
+372-->[com.squareup.picasso:picasso:2.71828] /Users/tejas/.gradle/caches/8.10.2/transforms/1dd90ec64dd1587256eb2d5c468728d6/transformed/jetified-picasso-2.71828/AndroidManifest.xml:8:9-11:40
+373            android:name="com.squareup.picasso.PicassoProvider"
+373-->[com.squareup.picasso:picasso:2.71828] /Users/tejas/.gradle/caches/8.10.2/transforms/1dd90ec64dd1587256eb2d5c468728d6/transformed/jetified-picasso-2.71828/AndroidManifest.xml:9:13-64
+374            android:authorities="com.hapihyper.delivery.com.squareup.picasso"
+374-->[com.squareup.picasso:picasso:2.71828] /Users/tejas/.gradle/caches/8.10.2/transforms/1dd90ec64dd1587256eb2d5c468728d6/transformed/jetified-picasso-2.71828/AndroidManifest.xml:10:13-72
+375            android:exported="false" />
+375-->[com.squareup.picasso:picasso:2.71828] /Users/tejas/.gradle/caches/8.10.2/transforms/1dd90ec64dd1587256eb2d5c468728d6/transformed/jetified-picasso-2.71828/AndroidManifest.xml:11:13-37
+376
+377        <activity
+377-->[com.google.android.gms:play-services-auth:21.2.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e188833743b874c6a7b612ecaacc4597/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:23:9-27:75
+378            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+378-->[com.google.android.gms:play-services-auth:21.2.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e188833743b874c6a7b612ecaacc4597/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:24:13-93
+379            android:excludeFromRecents="true"
+379-->[com.google.android.gms:play-services-auth:21.2.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e188833743b874c6a7b612ecaacc4597/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:25:13-46
+380            android:exported="false"
+380-->[com.google.android.gms:play-services-auth:21.2.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e188833743b874c6a7b612ecaacc4597/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:26:13-37
+381            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+381-->[com.google.android.gms:play-services-auth:21.2.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e188833743b874c6a7b612ecaacc4597/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:27:13-72
+382        <!--
+383            Service handling Google Sign-In user revocation. For apps that do not integrate with
+384            Google Sign-In, this service will never be started.
+385        -->
+386        <service
+386-->[com.google.android.gms:play-services-auth:21.2.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e188833743b874c6a7b612ecaacc4597/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:33:9-37:51
+387            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+387-->[com.google.android.gms:play-services-auth:21.2.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e188833743b874c6a7b612ecaacc4597/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:34:13-89
+388            android:exported="true"
+388-->[com.google.android.gms:play-services-auth:21.2.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e188833743b874c6a7b612ecaacc4597/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:35:13-36
+389            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+389-->[com.google.android.gms:play-services-auth:21.2.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e188833743b874c6a7b612ecaacc4597/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:36:13-107
+390            android:visibleToInstantApps="true" />
+390-->[com.google.android.gms:play-services-auth:21.2.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e188833743b874c6a7b612ecaacc4597/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:37:13-48
+391        <service
+391-->[com.google.firebase:firebase-database:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/9cc12772073a8edb94d027a7cb546d48/transformed/jetified-firebase-database-21.0.0/AndroidManifest.xml:26:9-35:19
+392            android:name="com.google.firebase.components.ComponentDiscoveryService"
+392-->[com.google.firebase:firebase-database:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/9cc12772073a8edb94d027a7cb546d48/transformed/jetified-firebase-database-21.0.0/AndroidManifest.xml:27:13-84
+393            android:directBootAware="true"
+393-->[com.google.firebase:firebase-common:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/d38d815e4c3abf757ea95766a2aceb4f/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:32:13-43
+394            android:exported="false" >
+394-->[com.google.firebase:firebase-database:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/9cc12772073a8edb94d027a7cb546d48/transformed/jetified-firebase-database-21.0.0/AndroidManifest.xml:28:13-37
+395            <meta-data
+395-->[com.google.firebase:firebase-database:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/9cc12772073a8edb94d027a7cb546d48/transformed/jetified-firebase-database-21.0.0/AndroidManifest.xml:29:13-31:85
+396                android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar"
+396-->[com.google.firebase:firebase-database:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/9cc12772073a8edb94d027a7cb546d48/transformed/jetified-firebase-database-21.0.0/AndroidManifest.xml:30:17-120
+397                android:value="com.google.firebase.components.ComponentRegistrar" />
+397-->[com.google.firebase:firebase-database:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/9cc12772073a8edb94d027a7cb546d48/transformed/jetified-firebase-database-21.0.0/AndroidManifest.xml:31:17-82
+398            <meta-data
+398-->[com.google.firebase:firebase-database:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/9cc12772073a8edb94d027a7cb546d48/transformed/jetified-firebase-database-21.0.0/AndroidManifest.xml:32:13-34:85
+399                android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar"
+399-->[com.google.firebase:firebase-database:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/9cc12772073a8edb94d027a7cb546d48/transformed/jetified-firebase-database-21.0.0/AndroidManifest.xml:33:17-109
+400                android:value="com.google.firebase.components.ComponentRegistrar" />
+400-->[com.google.firebase:firebase-database:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/9cc12772073a8edb94d027a7cb546d48/transformed/jetified-firebase-database-21.0.0/AndroidManifest.xml:34:17-82
+401            <meta-data
+401-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:57:13-59:85
+402                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+402-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:58:17-122
+403                android:value="com.google.firebase.components.ComponentRegistrar" />
+403-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:59:17-82
+404            <meta-data
+404-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:60:13-62:85
+405                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+405-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:61:17-119
+406                android:value="com.google.firebase.components.ComponentRegistrar" />
+406-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:62:17-82
+407            <meta-data
+407-->[com.google.firebase:firebase-installations:18.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/1aa809b9bf520aaf26c9c3cfacc042c9/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:15:13-17:85
+408                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+408-->[com.google.firebase:firebase-installations:18.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/1aa809b9bf520aaf26c9c3cfacc042c9/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:16:17-130
+409                android:value="com.google.firebase.components.ComponentRegistrar" />
+409-->[com.google.firebase:firebase-installations:18.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/1aa809b9bf520aaf26c9c3cfacc042c9/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:17:17-82
+410            <meta-data
+410-->[com.google.firebase:firebase-installations:18.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/1aa809b9bf520aaf26c9c3cfacc042c9/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:18:13-20:85
+411                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+411-->[com.google.firebase:firebase-installations:18.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/1aa809b9bf520aaf26c9c3cfacc042c9/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:19:17-127
+412                android:value="com.google.firebase.components.ComponentRegistrar" />
+412-->[com.google.firebase:firebase-installations:18.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/1aa809b9bf520aaf26c9c3cfacc042c9/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:20:17-82
+413            <meta-data
+413-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e79f23ba81e00cd91072ce426497960d/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:12:13-14:85
+414                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+414-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e79f23ba81e00cd91072ce426497960d/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:13:17-116
+415                android:value="com.google.firebase.components.ComponentRegistrar" />
+415-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/e79f23ba81e00cd91072ce426497960d/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:14:17-82
+416            <meta-data
+416-->[com.google.firebase:firebase-common:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/d38d815e4c3abf757ea95766a2aceb4f/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:35:13-37:85
+417                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+417-->[com.google.firebase:firebase-common:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/d38d815e4c3abf757ea95766a2aceb4f/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:36:17-109
+418                android:value="com.google.firebase.components.ComponentRegistrar" />
+418-->[com.google.firebase:firebase-common:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/d38d815e4c3abf757ea95766a2aceb4f/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:37:17-82
+419            <meta-data
+419-->[com.google.firebase:firebase-datatransport:18.2.0] /Users/tejas/.gradle/caches/8.10.2/transforms/36ad986e9703767d899dc5ba136860f8/transformed/jetified-firebase-datatransport-18.2.0/AndroidManifest.xml:25:13-27:85
+420                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+420-->[com.google.firebase:firebase-datatransport:18.2.0] /Users/tejas/.gradle/caches/8.10.2/transforms/36ad986e9703767d899dc5ba136860f8/transformed/jetified-firebase-datatransport-18.2.0/AndroidManifest.xml:26:17-115
+421                android:value="com.google.firebase.components.ComponentRegistrar" />
+421-->[com.google.firebase:firebase-datatransport:18.2.0] /Users/tejas/.gradle/caches/8.10.2/transforms/36ad986e9703767d899dc5ba136860f8/transformed/jetified-firebase-datatransport-18.2.0/AndroidManifest.xml:27:17-82
+422        </service>
+423
+424        <receiver
+424-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:29:9-40:20
+425            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+425-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:30:13-78
+426            android:exported="true"
+426-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:31:13-36
+427            android:permission="com.google.android.c2dm.permission.SEND" >
+427-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:32:13-73
+428            <intent-filter>
+428-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:33:13-35:29
+429                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+429-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:34:17-81
+429-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:34:25-78
+430            </intent-filter>
+431
+432            <meta-data
+432-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:37:13-39:40
+433                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+433-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:38:17-92
+434                android:value="true" />
+434-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:39:17-37
+435        </receiver>
+436        <!--
+437             FirebaseMessagingService performs security checks at runtime,
+438             but set to not exported to explicitly avoid allowing another app to call it.
+439        -->
+440        <service
+440-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:46:9-53:19
+441            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+441-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:47:13-82
+442            android:directBootAware="true"
+442-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:48:13-43
+443            android:exported="false" >
+443-->[com.google.firebase:firebase-messaging:24.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/4e730377eccebc960977dbb737b7da94/transformed/jetified-firebase-messaging-24.0.1/AndroidManifest.xml:49:13-37
+444            <intent-filter android:priority="-500" >
+444-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:95:13-97:29
+445                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+445-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:96:17-78
+445-->/Users/tejas/Downloads/hapi_hyper_delivery_phase_3/app/src/main/AndroidManifest.xml:96:25-75
+446            </intent-filter>
+447        </service>
+448
+449        <activity
+449-->[com.google.android.gms:play-services-base:18.5.0] /Users/tejas/.gradle/caches/8.10.2/transforms/20ef41048f8ca6644450fad0ddfc514e/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+450            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+450-->[com.google.android.gms:play-services-base:18.5.0] /Users/tejas/.gradle/caches/8.10.2/transforms/20ef41048f8ca6644450fad0ddfc514e/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+451            android:exported="false"
+451-->[com.google.android.gms:play-services-base:18.5.0] /Users/tejas/.gradle/caches/8.10.2/transforms/20ef41048f8ca6644450fad0ddfc514e/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+452            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+452-->[com.google.android.gms:play-services-base:18.5.0] /Users/tejas/.gradle/caches/8.10.2/transforms/20ef41048f8ca6644450fad0ddfc514e/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+453
+454        <provider
+454-->[com.google.firebase:firebase-common:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/d38d815e4c3abf757ea95766a2aceb4f/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:23:9-28:39
+455            android:name="com.google.firebase.provider.FirebaseInitProvider"
+455-->[com.google.firebase:firebase-common:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/d38d815e4c3abf757ea95766a2aceb4f/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:24:13-77
+456            android:authorities="com.hapihyper.delivery.firebaseinitprovider"
+456-->[com.google.firebase:firebase-common:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/d38d815e4c3abf757ea95766a2aceb4f/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:25:13-72
+457            android:directBootAware="true"
+457-->[com.google.firebase:firebase-common:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/d38d815e4c3abf757ea95766a2aceb4f/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:26:13-43
+458            android:exported="false"
+458-->[com.google.firebase:firebase-common:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/d38d815e4c3abf757ea95766a2aceb4f/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:27:13-37
+459            android:initOrder="100" />
+459-->[com.google.firebase:firebase-common:21.0.0] /Users/tejas/.gradle/caches/8.10.2/transforms/d38d815e4c3abf757ea95766a2aceb4f/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:28:13-36
+460        <!--
+461         The initialization ContentProvider will call FacebookSdk.sdkInitialize automatically
+462         with the application context. This config is merged in with the host app's manifest,
+463         but there can only be one provider with the same authority activated at any given
+464         point; so if the end user has two or more different apps that use Facebook SDK, only the
+465         first one will be able to use the provider. To work around this problem, we use the
+466         following placeholder in the authority to identify each host application as if it was
+467         a completely different provider.
+468        -->
+469        <provider
+469-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:29:9-32:40
+470            android:name="com.facebook.internal.FacebookInitProvider"
+470-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:30:13-70
+471            android:authorities="com.hapihyper.delivery.FacebookInitProvider"
+471-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:31:13-72
+472            android:exported="false" />
+472-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:32:13-37
+473
+474        <receiver
+474-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:34:9-40:20
+475            android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver"
+475-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:35:13-86
+476            android:exported="false" >
+476-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:36:13-37
+477            <intent-filter>
+477-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:37:13-39:29
+478                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED" />
+478-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:38:17-95
+478-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:38:25-92
+479            </intent-filter>
+480        </receiver>
+481        <receiver
+481-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:41:9-47:20
+482            android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver"
+482-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:42:13-118
+483            android:exported="false" >
+483-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:43:13-37
+484            <intent-filter>
+484-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:44:13-46:29
+485                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED" />
+485-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:45:17-103
+485-->[com.facebook.android:facebook-core:17.0.1] /Users/tejas/.gradle/caches/8.10.2/transforms/3fae355ec68936fe4bd637e88799ad43/transformed/jetified-facebook-core-17.0.1/AndroidManifest.xml:45:25-100
+486            </intent-filter>
+487        </receiver>
+488
+489        <provider
+489-->[androidx.emoji2:emoji2:1.3.0] /Users/tejas/.gradle/caches/8.10.2/transforms/380d4f5d1640d995e3b12d2e2b029ebc/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+490            android:name="androidx.startup.InitializationProvider"
+490-->[androidx.emoji2:emoji2:1.3.0] /Users/tejas/.gradle/caches/8.10.2/transforms/380d4f5d1640d995e3b12d2e2b029ebc/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+491            android:authorities="com.hapihyper.delivery.androidx-startup"
+491-->[androidx.emoji2:emoji2:1.3.0] /Users/tejas/.gradle/caches/8.10.2/transforms/380d4f5d1640d995e3b12d2e2b029ebc/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+492            android:exported="false" >
+492-->[androidx.emoji2:emoji2:1.3.0] /Users/tejas/.gradle/caches/8.10.2/transforms/380d4f5d1640d995e3b12d2e2b029ebc/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+493            <meta-data
+493-->[androidx.emoji2:emoji2:1.3.0] /Users/tejas/.gradle/caches/8.10.2/transforms/380d4f5d1640d995e3b12d2e2b029ebc/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+494                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+494-->[androidx.emoji2:emoji2:1.3.0] /Users/tejas/.gradle/caches/8.10.2/transforms/380d4f5d1640d995e3b12d2e2b029ebc/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+495                android:value="androidx.startup" />
+495-->[androidx.emoji2:emoji2:1.3.0] /Users/tejas/.gradle/caches/8.10.2/transforms/380d4f5d1640d995e3b12d2e2b029ebc/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+496            <meta-data
+496-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/tejas/.gradle/caches/8.10.2/transforms/355c8846369f01c4f7cc0baa5379a4dc/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+497                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+497-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/tejas/.gradle/caches/8.10.2/transforms/355c8846369f01c4f7cc0baa5379a4dc/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+498                android:value="androidx.startup" />
+498-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/tejas/.gradle/caches/8.10.2/transforms/355c8846369f01c4f7cc0baa5379a4dc/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+499            <meta-data
+499-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+500                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+500-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+501                android:value="androidx.startup" />
+501-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+502        </provider>
+503
+504        <service
+504-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/tejas/.gradle/caches/8.10.2/transforms/965ad78a0755e8afbd797ea67f5e62ef/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:28:9-34:19
+505            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+505-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/tejas/.gradle/caches/8.10.2/transforms/965ad78a0755e8afbd797ea67f5e62ef/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:29:13-103
+506            android:exported="false" >
+506-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/tejas/.gradle/caches/8.10.2/transforms/965ad78a0755e8afbd797ea67f5e62ef/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:30:13-37
+507            <meta-data
+507-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/tejas/.gradle/caches/8.10.2/transforms/965ad78a0755e8afbd797ea67f5e62ef/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:31:13-33:39
+508                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+508-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/tejas/.gradle/caches/8.10.2/transforms/965ad78a0755e8afbd797ea67f5e62ef/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:32:17-94
+509                android:value="cct" />
+509-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/tejas/.gradle/caches/8.10.2/transforms/965ad78a0755e8afbd797ea67f5e62ef/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:33:17-36
+510        </service>
+511        <service
+511-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/tejas/.gradle/caches/8.10.2/transforms/6ecbfaec7d701125b61e57e23aa32d23/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:26:9-30:19
+512            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+512-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/tejas/.gradle/caches/8.10.2/transforms/6ecbfaec7d701125b61e57e23aa32d23/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:27:13-117
+513            android:exported="false"
+513-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/tejas/.gradle/caches/8.10.2/transforms/6ecbfaec7d701125b61e57e23aa32d23/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:28:13-37
+514            android:permission="android.permission.BIND_JOB_SERVICE" >
+514-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/tejas/.gradle/caches/8.10.2/transforms/6ecbfaec7d701125b61e57e23aa32d23/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:29:13-69
+515        </service>
+516
+517        <receiver
+517-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/tejas/.gradle/caches/8.10.2/transforms/6ecbfaec7d701125b61e57e23aa32d23/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:32:9-34:40
+518            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+518-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/tejas/.gradle/caches/8.10.2/transforms/6ecbfaec7d701125b61e57e23aa32d23/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:33:13-132
+519            android:exported="false" />
+519-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/tejas/.gradle/caches/8.10.2/transforms/6ecbfaec7d701125b61e57e23aa32d23/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:34:13-37
+520        <receiver
+520-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+521            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+521-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+522            android:directBootAware="false"
+522-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+523            android:enabled="true"
+523-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+524            android:exported="true"
+524-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+525            android:permission="android.permission.DUMP" >
+525-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+526            <intent-filter>
+526-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+527                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+527-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+527-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+528            </intent-filter>
+529            <intent-filter>
+529-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+530                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+530-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+530-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+531            </intent-filter>
+532            <intent-filter>
+532-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+533                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+533-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+533-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+534            </intent-filter>
+535            <intent-filter>
+535-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+536                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+536-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+536-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/tejas/.gradle/caches/8.10.2/transforms/978d408b1a65aca6d846232a905ccbdc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+537            </intent-filter>
+538        </receiver>
+539    </application>
+540
+541</manifest>

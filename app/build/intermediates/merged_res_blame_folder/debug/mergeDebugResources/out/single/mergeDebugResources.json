@@ -1,0 +1,1062 @@
+[
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_phone_white.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_phone_white.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_stripe.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_stripe.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_start_trip.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_start_trip.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_drop_down.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/drop_down.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_credit_card_payment.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_credit_card_payment.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_position_a.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_position_a.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_border_radius_blue.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_border_radius_blue.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-mdpi_ic_link.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-mdpi/ic_link.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_dialog_payment.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/dialog_payment.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_passenger_end_trip.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/passenger_end_trip.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_slide_out_up.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/slide_out_up.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_request_passenger.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_request_passenger.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_shrink_from_top.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/shrink_from_top.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_header_activity.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_header_activity.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_img_car_two.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/img_car_two.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_slide_out_left2.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/slide_out_left2.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_online.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_online.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_star_none_white.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_star_none_white.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_border_radius_white.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_border_radius_white.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_detail_history.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_detail_history.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_change_password.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_change_password.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_menu1.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_menu1.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_item_history.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_item_history.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_delete.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_delete.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_list_history.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_list_history.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_confirm.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_confirm.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_dialog_forgot_password.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/dialog_forgot_password.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_blue_button.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_blue_button.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_detail_transfers1.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_detail_transfers1.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_slide_in_right.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_paypal_logo_new.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/paypal_logo_new.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-hdpi_ic_from.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-hdpi/ic_from.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_twitter.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_twitter.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_fadeout.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/fadeout.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_step_unselect_circle.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/step_unselect_circle.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xxhdpi_ic_link.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xxhdpi/ic_link.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_item_state.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/item_state.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_border_select_people.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_border_select_people.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-nodpi_splash_logo.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-nodpi/splash_logo.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_menu.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_menu.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_slide_out_right.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/slide_out_right.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_link.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_link.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_item.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_item.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_slide_right_in.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/slide_right_in.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_icon_delete.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/icon_delete.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_step_select_circle.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/step_select_circle.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_intro.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_intro.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_bg_google.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/bg_google.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_error.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_error.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_slide_in_from_bottom.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/slide_in_from_bottom.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_intro.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_intro.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_start_for_driver_trip.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_start_for_driver_trip.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_login_driver.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/login_driver.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_web_view.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_web_view.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_payout.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_payout.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_dialog_create_request.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_dialog_create_request.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_google_circle.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_google_circle.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_img_header_above.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/img_header_above.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_car_a.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_car_a.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_google.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_google.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-hdpi_ic_close.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-hdpi/ic_close.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_show_passenger.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_show_passenger.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_signature.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_signature.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_fadein.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/fadein.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-hdpi_ic_facebook.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-hdpi/ic_facebook.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_edit_border_black.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_edit_border_black.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_phone_grey.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_phone_grey.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_bg_facebook.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/bg_facebook.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_rating_passenger.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_rating_passenger.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_crosshairs_gps_red.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_crosshairs_gps_red.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_img_car_one.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/img_car_one.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_payment.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_payment.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_star_none.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_star_none.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_shrink_from_topright_to_bottomleft.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/shrink_from_topright_to_bottomleft.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_bottom_sheet_dialog.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_bottom_sheet_dialog.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_red_button.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_red_button.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_upload.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_upload.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_location.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_location.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_terms_condition.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_terms_condition.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_default_ptr_rotate.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/default_ptr_rotate.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_item_cartype.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/item_cartype.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xxhdpi_ic_menu1.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xxhdpi/ic_menu1.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_slide_in_left.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/slide_in_left.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_shrink_from_bottom.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/shrink_from_bottom.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_powered_by_google_on_white.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/powered_by_google_on_white.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_star_vote.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_star_vote.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_camera_front_variant_white.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_camera_front_variant_white.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_slide_in_up.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/slide_in_up.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-mdpi_ic_to.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-mdpi/ic_to.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-mdpi_bg_input.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-mdpi/bg_input.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_grow_from_bottom.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/grow_from_bottom.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_dialog_item.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/dialog_item.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_indicator_bg_bottom.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/indicator_bg_bottom.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_google.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/google.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_passenger_waiting_confirmation.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_passenger_waiting_confirmation.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_push_left_out.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/push_left_out.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_item_payment_history.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_item_payment_history.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_push_left_in_80.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/push_left_in_80.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_pump_bottom.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/pump_bottom.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_detail_transfers.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_detail_transfers.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_cart1.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_cart1.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-hdpi_ic_menu1.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-hdpi/ic_menu1.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_start_trip.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_start_trip.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-mdpi_img_linkrider.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-mdpi/img_linkrider.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_crosshairs_grey.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_crosshairs_grey.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_progress_dialog.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_progress_dialog.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_position_b.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_position_b.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_from.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_from.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_change_pwd.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_change_pwd.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_passenger_trip.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_passenger_trip.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_img_linkrider.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/img_linkrider.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_help.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_help.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_slide_in_from_top.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/slide_in_from_top.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_img_linkrider.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/img_linkrider.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_passenger_page2.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_passenger_page2.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_slide_out_left.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_before_online.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_before_online.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_textbox_blue.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_textbox_blue.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_driver.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_driver.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_bg_input.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/bg_input.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_waiting_driver_confirm.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_waiting_driver_confirm.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-hdpi_ic_launcher.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-hdpi_img_linkrider.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-hdpi/img_linkrider.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_link.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_link.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_push_left_in.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/push_left_in.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_item_type_car.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/item_type_car.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_custom_button.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/custom_button.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_end.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_end.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_star_vote_white.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_star_vote_white.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_button_help.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_button_help.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bank_transfer.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bank_transfer.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_add.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_custom_request_passenger.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/custom_request_passenger.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_slide_out_to_top.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/slide_out_to_top.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_draw_clear.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/draw_clear.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_cart2.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_cart2.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_trip_history.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_trip_history.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_dialog_payment_stripe.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/dialog_payment_stripe.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xxhdpi_ic_facebook.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xxhdpi/ic_facebook.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_crosshairs_gps_blue.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_crosshairs_gps_blue.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_custom_button_two.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/custom_button_two.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_call.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_call.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_grow_from_top.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/grow_from_top.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-hdpi_ic_to.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-hdpi/ic_to.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_item_state_drop.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/item_state_drop.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_sms.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_sms.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_rating_passenger.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/rating_passenger.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_grow_from_bottomleft_to_topright.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/grow_from_bottomleft_to_topright.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_item_auto_place.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/item_auto_place.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_people.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_people.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_promotion.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_promotion.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_receiver_camera.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/receiver_camera.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_passenger_page1.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_passenger_page1.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_signup.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_grow_from_topright_to_bottomleft.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/grow_from_topright_to_bottomleft.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_launcher.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_input.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_input.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_to.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_to.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_location_cicle.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_location_cicle.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_pull_to_refresh_header_horizontal.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/pull_to_refresh_header_horizontal.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_face_new.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_face_new.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-mdpi_ic_from.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-mdpi/ic_from.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_show_task_customer.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_show_task_customer.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_profile.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_avartar.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_avartar.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_push_right_out_80.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/push_right_out_80.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_star_vote_white.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_star_vote_white.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_push_right_out.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/push_right_out.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_login_passenger.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/login_passenger.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_grow_from_topleft_to_bottomright.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/grow_from_topleft_to_bottomright.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_payment.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_payment.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_header_back.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_header_back.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-hdpi_no_image_available_horizontal.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-hdpi/no_image_available_horizontal.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_rail.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/rail.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_grow_from_bottomright_to_topleft.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/grow_from_bottomright_to_topleft.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_cart3.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_cart3.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_black_transparent.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_black_transparent.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_slide_out_to_bottom.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/slide_out_to_bottom.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xxhdpi_ic_header_back.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xxhdpi/ic_header_back.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_only_header.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_only_header.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_push_right_in.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/push_right_in.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-mdpi_ic_facebook.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-mdpi/ic_facebook.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_paypal_two.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_paypal_two.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_shrink_from_bottomleft_to_topright.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/shrink_from_bottomleft_to_topright.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_list_payment_history.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_list_payment_history.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_camera_front_variant_grey.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_camera_front_variant_grey.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-hdpi_ic_link.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-hdpi/ic_link.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_end_trip.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_end_trip.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_updateprofile.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_updateprofile.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_subtract.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_subtract.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_menu1.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_menu1.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xxhdpi_ic_from.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xxhdpi/ic_from.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_launcher.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_launcher.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_chevron_left_white.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_chevron_left_white.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_receiver_gallery.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/receiver_gallery.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_img_taxi_dank.jpg.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/img_taxi_dank.jpg"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_start_task.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_start_task.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_yeardialog.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/yeardialog.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xxhdpi_img_linkrider.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xxhdpi/img_linkrider.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_img_taxi.jpg.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/img_taxi.jpg"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_title.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_title.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_online.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_online.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_main.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_imt_temp_avartar.jpg.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/imt_temp_avartar.jpg"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_start.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_start.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_shrink_from_topleft_to_bottomright.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/shrink_from_topleft_to_bottomright.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_shrink_from_bottomright_to_topleft.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/shrink_from_bottomright_to_topleft.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_dialog_payment_method.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/dialog_payment_method.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/anim_pump_top.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/anim/pump_top.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_car_c.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_car_c.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_car.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_car.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/xml_data_extraction_rules.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_menu.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_menu.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_editext_border_black.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_editext_border_black.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_dialog_bank_transfer.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/dialog_bank_transfer.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_payment_transfers.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_payment_transfers.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-mdpi_ic_launcher.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_pull_to_refresh_header_vertical.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/pull_to_refresh_header_vertical.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_error_web.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_error_web.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xxhdpi_bg_dialog_progress.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xxhdpi/bg_dialog_progress.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_ac__confirm_pay_by_cash.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/ac__confirm_pay_by_cash.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_login.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_login.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xxhdpi_ic_to.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xxhdpi/ic_to.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_gps.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_gps.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_rating_bar.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_rating_bar.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_dialog_enter_distance.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/dialog_enter_distance.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xxhdpi_bg_input.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xxhdpi/bg_input.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_car_b.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_car_b.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_header_back.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_header_back.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_atm_card.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_atm_card.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_header.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_header.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_header_trip.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_header_trip.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_view_custom_marker.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/view_custom_marker.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_layout_menu.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/layout_menu.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_my_share_code.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_my_share_code.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_share.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_share.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_register.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_indicator_bg_top.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/indicator_bg_top.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_crosshairs_grey.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_crosshairs_grey.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_map_driver.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_map_driver.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_paypal.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_paypal.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_background_passenger.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/background_passenger.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_textbox_white.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_textbox_white.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_facebook_circle.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_facebook_circle.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-hdpi_bg_input.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-hdpi/bg_input.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_fragment_rating_driver.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/fragment_rating_driver.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_draw_undo.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/draw_undo.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-mdpi_ic_menu1.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-mdpi/ic_menu1.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_default_ptr_flip.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/default_ptr_flip.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_bg_rating_bar_white.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/bg_rating_bar_white.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_ic_avatar_default.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/ic_avatar_default.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/layout_activity_splash.xml.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xxhdpi_ic_launcher.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable_indicator_arrow.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable/indicator_arrow.png"
+    },
+    {
+        "merged": "com.hapihyper.delivery.app-debug-60:/drawable-xhdpi_ic_facebook.png.flat",
+        "source": "com.hapihyper.delivery.app-main-62:/drawable-xhdpi/ic_facebook.png"
+    }
+]

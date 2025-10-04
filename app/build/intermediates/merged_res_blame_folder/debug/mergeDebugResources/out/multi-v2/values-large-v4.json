@@ -1,0 +1,60 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.hapihyper.delivery.app-mergeDebugResources-58:/values-large-v4/values-large-v4.xml",
+            "map": [
+                {
+                    "source": "/Users/tejas/.gradle/caches/8.10.2/transforms/40f73333a2b672216d2b901be6548054/transformed/jetified-android-crop-1.0.1/res/values-large/values-large.xml",
+                    "from": {
+                        "startLines": "4",
+                        "startColumns": "4",
+                        "startOffsets": "172",
+                        "endColumns": "47",
+                        "endOffsets": "215"
+                    },
+                    "to": {
+                        "startLines": "9",
+                        "startColumns": "4",
+                        "startOffsets": "532",
+                        "endColumns": "47",
+                        "endOffsets": "575"
+                    }
+                },
+                {
+                    "source": "/Users/tejas/.gradle/caches/8.10.2/transforms/d904a2c2d5081714e7b22cda46e1c79c/transformed/material-1.12.0/res/values-large-v4/values-large-v4.xml",
+                    "from": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,169,285,407",
+                        "endColumns": "113,115,121,133",
+                        "endOffsets": "164,280,402,536"
+                    },
+                    "to": {
+                        "startLines": "12,13,14,15",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "800,914,1030,1152",
+                        "endColumns": "113,115,121,133",
+                        "endOffsets": "909,1025,1147,1281"
+                    }
+                },
+                {
+                    "source": "/Users/tejas/.gradle/caches/8.10.2/transforms/1697aed881c6f739627535db01ad6989/transformed/appcompat-1.7.0/res/values-large-v4/values-large-v4.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,114,185,256,326,396,464,532,636",
+                        "endColumns": "58,70,70,69,69,67,67,103,115",
+                        "endOffsets": "109,180,251,321,391,459,527,631,747"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,10,11",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,114,185,256,326,396,464,580,684",
+                        "endColumns": "58,70,70,69,69,67,67,103,115",
+                        "endOffsets": "109,180,251,321,391,459,527,679,795"
+                    }
+                }
+            ]
+        }
+    ]
+}
